@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+python-dotenv
+anthropic
+httpx
+pytest
+numpy
+matplotlib
+seaborn
+nbconvert
+ipykernel
